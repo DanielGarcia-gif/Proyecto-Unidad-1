@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online Base</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Tienda Online</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#quienes">Quiénes somos</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#registro">Registro</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div>
+        <h2>Bienvenido a Nuestra Tienda</h2>
+        <p>Encuentra los mejores productos al mejor precio.</p>
+    </div>
+</section>
+
+<section class="about container" id="quienes">
+    <div>
+        <h2>Quiénes somos</h2>
+        <p>Somos una tienda comprometida con la calidad y la satisfacción de nuestros clientes. Ofrecemos productos seleccionados y un servicio excepcional.</p>
+    </div>
+    <img src="img/nuestroEquipo.jpg" alt="Nuestro equipo">
+</section>
+
+<section class="catalog container" id="catalogo">
+    <h2>Catálogo de Productos</h2>
+    <div class="catalog">
+        <div class="product">
+            <img src="" alt="Producto 1">
+            <h3>Producto 1</h3>
+            <p>Descripción breve del producto 1.</p>
+        </div>
+        <div class="product">
+            <img src="" alt="Producto 2">
+            <h3>Producto 2</h3>
+            <p>Descripción breve del producto 2.</p>
+        </div>
+        <div class="product">
+            <img src="" alt="Producto 3">
+            <h3>Producto 3</h3>
+            <p>Descripción breve del producto 3.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="registro">
+    <h2>Registro</h2>
+    <form>
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="password" placeholder="Contraseña" required>
+        <button type="submit">Registrarse</button>
+    </form>
+</section>
+
+<section class="container" id="contacto">
+    <h2>Contacto</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea placeholder="Mensaje" rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>2025 Tienda Online. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
